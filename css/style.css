@@ -1,0 +1,383 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #9b38f3;
+    --secondary-color: #ffffff;
+     font-family: 'Playfair Display', serif;
+      font-weight: 500;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #ffffff,#6e449e29, #1e013871, #ffffff);
+  font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+}
+
+.brand-logo {
+  font-family: 'Playfair Display', serif;
+}
+
+
+.nav-link:focus {
+    outline: 0.7px solid var(--primary-color);
+    border-radius: 100px;
+    box-shadow: 1px 1px  2px 2px var(--primary-color) ;
+}
+.nav-link  {
+
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+
+  font-style: normal;
+  color: linear-gradient(90deg, #2e2e81, #200232);
+
+}
+
+.btn-primary {
+  background-color: #9b38f3;
+  border: none;
+  color: #ffffff;
+}
+.btn-primary:hover {
+  background-color: #d89bfe; 
+}
+
+header .navbar {
+  background: rgba(255, 255, 255, 0.18) !important;
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border-radius: 10px;
+
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 1px  8px 32px rgba(0, 0, 0, 0.15);
+}
+
+header .navbar.scrolled {
+  background: rgba(255, 255, 255, 0.311) !important;
+}
+
+.brand-divider {
+  position: relative;
+  padding-right: 26px;
+    font-family: 'Poppins', sans-serif;
+  font-size: 26px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  color: #1e0138;
+  
+
+  font-family: 'Cinzel', serif;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.brand-divider::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 15%;
+  height: 70%;
+  width: 3px;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(6px);
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(155, 56, 243, 0.5);
+
+
+
+}
+.brand-divider {
+  position: relative;
+  padding-right: 24px;
+  
+}
+
+  
+.social-icons {
+    z-index: 9999;
+    right: 0;
+    margin-right: 0.65rem;
+    position: fixed;
+    top: 50%;
+    flex-direction: column;
+    position: absolute;
+    gap: 10px;
+    padding: 10px;
+    width: 40px;
+    
+}
+
+
+.social-icons a i {
+    transition:  0.2s ease;
+    opacity: 1;
+}
+
+.social-icons a:hover i {
+    transform: scale(1.2);
+color: #d89bfe;}
+.social-icons a i {
+  color: #0dcaf0;
+}
+
+.social-icons a:hover i {
+  transform: scale(1.2);
+color: #d89bfe;}
+.brand-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+/* ////////////////////////////////////////////////////////////////////////header///end//////////// */
+
+
+.glass {
+  background: linear-gradient(
+    90deg,
+    rgba(241, 219, 255, 0.1),
+    rgba(60, 60, 61, 0.244),
+    #dddadd,
+    #b5aab9
+  );
+     margin-top: 10px;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  backdrop-filter: blur(22px);
+  border: 1px solid rgba(255,255,255,0.3);
+  box-shadow: 0 8px 32px rgba(31,38,135,0.25);
+}
+
+
+.glass {
+    background: rgba(255, 255, 255, 0.15); 
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.25);
+} 
+
+.text-light2{
+    color: #4177ff;
+}
+
+.accordion-button {
+    background: rgba(255, 255, 255, 0.2) !important;
+    color: #6f42c1;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(111, 66, 193, 0.3);
+    border-radius: 8px;
+    margin-bottom: 5px;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 10px rgba(155, 56, 243, 0.6);
+    border-color: #d89bfe;
+}
+
+.accordion-button:not(.collapsed) {
+    background: linear-gradient(90deg, #9b38f3, #d89bfe);
+    color: #fff;
+}
+
+.accordion-body {
+    background: rgba(255, 255, 255, 0.05);
+    color: #333;
+    font-size: 16px;
+    font-family: 'Lucida Sans', sans-serif;
+    line-height: 1.6;
+    padding: 15px 20px;
+}
+
+.accordion-button:hover {
+    background: rgba(155, 56, 243, 0.15);
+    color: #9b38f3;
+}
+
+
+.container-fluid img{
+    border-radius: 50%;
+}
+.fancy-hr {
+    border: none;                  
+    height: 2px;                   
+    width: 900px;                  
+    background: linear-gradient(100deg, #9b38f3, #9b38f3, #4848ff,#4c68f5); 
+    margin: 20px auto;              
+    border-radius: 5px;             
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); 
+}
+
+
+
+.fab{
+    position: absolute;
+    
+}
+
+.glass2 {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+}
+
+textarea {
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  resize: none;
+  font-size: 16px;
+  color: #1e0138;
+}
+
+.copyBtn {
+  transition: 0.3s;
+}
+
+.copyBtn:hover {
+  transform: scale(1.05);
+}
+
+
+
+
+
+.special-card {
+    position: relative;
+}
+
+.special-card::before {
+    position: absolute;
+    content: "";
+    background: rgba(133, 204, 234, 0.1);
+    opacity: 0;
+    transition: all 0.8s ease;
+    z-index: 1;
+      width: 0;
+    height: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.special-card:hover::before {
+    height: 100%;
+    width: 100%;
+    opacity: 1;
+}
+
+.special-card::after {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    left: 0;
+    top: 0;
+    background: rgba(166, 216, 252, 0.1);
+    opacity: 0;
+    transition: all 0.8s ease;
+    z-index: 1;
+}
+
+.special-card:hover::after {
+    height: 100%;
+    width: 100%;
+    opacity: 1;
+}
+
+.clip-slant {
+    overflow: hidden;
+    position: relative;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 15% 100%);
+    transition: transform 0.4s ease-in-out;
+}
+
+.clip-rect {
+    overflow: hidden;
+    position: relative;
+    height: 330px;
+}
+
+.clip-slant2 {
+    overflow: hidden;
+    position: relative;
+     clip-path: polygon(0 0, 100% 15%, 100% 100%, 0 100%);
+    transition: transform 0.4s ease-in;
+}
+
+.special-image {
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    /* min-height: 100%; */
+    background-position: center;
+    background-size: cover;
+    transition: transform 0.5s ease-in;
+}
+
+.special-image1 {
+    background-image: url(../images/per1.jfif);
+}
+
+.special-image2 {
+    background-image: url(../images/Morning\ Muse\ –\ Soft\ Perfume\ for\ Daily\ Rituals.jfif);
+}
+
+.special-image3 {
+    background-image: url(../images/Dior\,\ духи\,\ предметное\ фото\,\ нейрофото\,\ эстетика.jfif);
+}
+
+.special-image4 {
+    background-image: url(../images/Perfume\,3.jfif);
+}
+
+.card:hover .special-image {
+    transform: scale(1.05);
+}
+
+.special-btn:hover {
+    background-color: rgb(165, 165, 165);
+    border: none;
+}
+
+.custom-card {
+    transition: transform 0.7s ease;
+    cursor: pointer;
+}
+
+.custom-card:hover {
+    transform: scale(0.9);
+}
+.wider-container {
+    max-width: 1200px;
+}
+.special-card2{
+    transition: 0.5s;
+}
+.special-card2:hover{
+    cursor: pointer;
+    transform: scale(1.03);
+}
+
+.text-center5{
+     font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
